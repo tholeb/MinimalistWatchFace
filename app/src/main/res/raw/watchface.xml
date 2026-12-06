@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  Minimal Hybrid - Watch Face Format v2 (Galaxy Watch, Wear OS 5+)
+  Minimal Hybrid - Watch Face Format v4 (Galaxy Watch, Wear OS 6+)
   Analog + digital time, two gauge rings, a customisable widget, weather (icon + temperature), battery.
 -->
 <WatchFace width="450" height="450">
@@ -42,9 +42,51 @@
       <ListOption id="on" displayName="opt_show" screenReaderText="opt_show" />
       <ListOption id="off" displayName="opt_hide" screenReaderText="opt_hide" />
     </ListConfiguration>
+    <!-- Background photo, picked (e.g. the phone's wallpaper) in the phone's companion app -->
+    <ListConfiguration id="show_photo" displayName="cfg_show_photo" screenReaderText="cfg_show_photo" defaultValue="off">
+      <ListOption id="off" displayName="opt_hide" screenReaderText="opt_hide" />
+      <ListOption id="on" displayName="opt_show" screenReaderText="opt_show" />
+    </ListConfiguration>
+    <ListConfiguration id="photo_dim" displayName="cfg_photo_dim" screenReaderText="cfg_photo_dim" defaultValue="medium">
+      <ListOption id="light" displayName="opt_dim_light" screenReaderText="opt_dim_light" />
+      <ListOption id="medium" displayName="opt_dim_medium" screenReaderText="opt_dim_medium" />
+      <ListOption id="strong" displayName="opt_dim_strong" screenReaderText="opt_dim_strong" />
+    </ListConfiguration>
+    <PhotosConfiguration id="photo" configType="SINGLE" />
   </UserConfigurations>
 
   <Scene backgroundColor="#FF000000">
+
+    <!-- ===== Background photo (behind everything), darkened so the face stays readable.
+         Hidden in always-on display. ===== -->
+    <ListConfiguration id="show_photo">
+    <ListOption id="on">
+    <Group name="photo" x="0" y="0" width="450" height="450">
+      <PartImage x="0" y="0" width="450" height="450">
+        <Photos source="[CONFIGURATION.photo]" defaultImageResource="photo_default" />
+      </PartImage>
+      <ListConfiguration id="photo_dim">
+        <ListOption id="light">
+          <PartDraw x="0" y="0" width="450" height="450">
+            <Rectangle x="0" y="0" width="450" height="450"><Fill color="#66000000" /></Rectangle>
+          </PartDraw>
+        </ListOption>
+        <ListOption id="medium">
+          <PartDraw x="0" y="0" width="450" height="450">
+            <Rectangle x="0" y="0" width="450" height="450"><Fill color="#99000000" /></Rectangle>
+          </PartDraw>
+        </ListOption>
+        <ListOption id="strong">
+          <PartDraw x="0" y="0" width="450" height="450">
+            <Rectangle x="0" y="0" width="450" height="450"><Fill color="#C8000000" /></Rectangle>
+          </PartDraw>
+        </ListOption>
+      </ListConfiguration>
+      <Variant mode="AMBIENT" target="alpha" value="0" />
+    </Group>
+    </ListOption>
+    <ListOption id="off" />
+    </ListConfiguration>
 
     <ListConfiguration id="show_battery">
     <ListOption id="on">

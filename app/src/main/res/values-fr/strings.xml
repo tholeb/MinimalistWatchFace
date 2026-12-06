@@ -21,4 +21,9 @@
     <string name="color_white">Blanc</string>
     <string name="color_grey">Gris</string>
     <string name="color_dark_grey">Gris foncé</string>
+    <string name="cfg_show_photo">Photo de fond</string>
+    <string name="cfg_photo_dim">Assombrissement</string>
+    <string name="opt_dim_light">Léger</string>
+    <string name="opt_dim_medium">Moyen</string>
+    <string name="opt_dim_strong">Fort</string>
 </resources>

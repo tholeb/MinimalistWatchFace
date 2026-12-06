@@ -1,6 +1,6 @@
 # Minimal Hybrid – Galaxy Watch watch face
 
-A minimalist analog + digital watch face for the Galaxy Watch 9 (any watch on Wear OS 5 or newer). It's written in Watch Face Format v2 and has no code, only resources.
+A minimalist analog + digital watch face for the Galaxy Watch 9 (any watch on Wear OS 6 or newer). It's written in Watch Face Format v4 and has no code, only resources.
 
 <p align="center">
   <img src="docs/screenshots/default.png" width="300" alt="Default setup: battery and step rings, next event, weather">
@@ -33,6 +33,7 @@ The screenshots are captured from the Wear OS emulator. The emulator has no weat
 | Battery ring | Charge level around the edge, orange when low | On / off |
 | Date | Grey, e.g. `Wed 18/11` | On / off |
 | Digital + analog time | Digital follows the phone's 12/24 h setting | Hands colour, seconds on / off |
+| Background photo | Off (black background) | Any photo from the phone, e.g. your wallpaper, darkened by a light, medium or strong dimming layer |
 
 How the rings show each kind of widget:
 
@@ -41,7 +42,7 @@ How the rings show each kind of widget:
 - **Segments** (sleep stages…): the arc uses the widget's own colours.
 - **Text** (barometer, world clock, alarm…): no arc; the icon and value are centred along the bezel, with the title on a smaller curve inside.
 
-**Always-on display**: only the digital clock, the hour and minute hands and the battery ring stay, dimmed to about half brightness. Widgets, weather, date and the seconds hand are hidden.
+**Always-on display**: only the digital clock, the hour and minute hands and the battery ring stay, dimmed to about half brightness. Widgets, weather, date, the background photo and the seconds hand are hidden.
 
 ## Customise it on the watch
 
@@ -50,10 +51,21 @@ The Customise screen is in English or French, following the watch's language.
 1. Long-press the watch face, then tap **Customise**.
 2. Swipe between the pages:
    - **Colour**: **Accent colour** (seconds hand and centre dot: orange, red, yellow, green, blue, violet, pink, white) and **Hands colour** (grey, white, dark grey).
-   - **Show / hide**: set **Weather**, **Battery ring**, **Date** and **Seconds hand** to **Show** or **Hide**.
+   - **Show / hide**: set **Weather**, **Battery ring**, **Date**, **Seconds hand** and **Background photo** to **Show** or **Hide**.
+   - **Photo dimming**: **Light**, **Medium** or **Strong**. This darkens the background photo so the hands and widgets stay readable.
    - **Complications**: tap a widget to pick one from the watch or any installed app. The rings (**Left ring**, **Right ring**) only offer bezel-friendly widgets: gauges and progress bars fill the arc (green for a range, blue for a goal, the widget's own colours for segments); text widgets are written along the bezel with their icon. **Bottom widget** is under the clock and shows the chosen widget's icon and value, centred.
 
 You can do the same from the phone in the **Galaxy Wearable** app under **Watch faces → Customise**.
+
+### Use your phone's wallpaper as the background
+
+The photo itself can only be picked from the phone:
+
+1. On the phone, open **Galaxy Wearable → Watch faces → Minimal Hybrid → Customise**.
+2. Set **Background photo** to **Show**, then choose your wallpaper image from the gallery. Any framing or cropping is done in the phone app's own picker.
+3. If you change your phone's wallpaper later, pick the new image again. The watch doesn't follow the phone's wallpaper by itself.
+
+Until a photo is picked, a dark blue gradient is shown.
 
 ## Build & install
 
@@ -70,3 +82,4 @@ You can do the same from the phone in the **Galaxy Wearable** app under **Watch 
 - `app/src/main/res/raw/watchface.xml`: the whole face, including layout, colours and customisation options.
 - `app/src/main/res/values/strings.xml`: names shown in the Customise screen.
 - `app/src/main/res/drawable-nodpi/preview.png`: the picture shown in the watch face picker.
+- `app/src/main/res/drawable-nodpi/photo_default.png`: the background shown until a photo is picked (must stay under 50 KB).
