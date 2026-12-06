@@ -20,7 +20,12 @@ Every widget can be swapped, recoloured or hidden from the watch itself. Here ar
 | <img src="docs/screenshots/fitness.png" width="220"> | <img src="docs/screenshots/minimal.png" width="220"> | <img src="docs/screenshots/always-on.png" width="220"> |
 | Sleep stages as coloured segments, heart rate gauge, steps below; green accent | Battery ring, date and weather hidden; text widgets only; violet accent | Only the clocks and the battery ring, dimmed |
 
-The screenshots are captured from the Wear OS emulator. The emulator has no weather or health data, so the weather and most widgets show sample values.
+| Photo, light dimming | Photo, medium dimming | Photo, strong dimming |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/photo-light.png" width="220"> | <img src="docs/screenshots/photo-medium.png" width="220"> | <img src="docs/screenshots/photo-strong.png" width="220"> |
+| Background photo (here a sample wallpaper) with the default widgets on top | Same photo with the default dimming | Darkest dimming, for busy or bright photos |
+
+The screenshots are captured from the Wear OS emulator. The emulator has no weather or health data, so the weather and most widgets show sample values. The photo screenshots use a sample wallpaper image in place of a photo picked on the phone.
 
 ## What's on the face
 
