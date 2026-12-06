@@ -8,8 +8,8 @@ android {
 
     defaultConfig {
         applicationId = "com.watch9.minimalhybrid"
-        // Watch Face Format v2 (weather data) requires Wear OS 5 = API 34
-        minSdk = 34
+        // Watch Face Format v4 (background photo) requires Wear OS 6 = API 36
+        minSdk = 36
         targetSdk = 35
         versionCode = 1
         versionName = "1.0"

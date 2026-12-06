@@ -22,4 +22,9 @@
     <string name="color_white">White</string>
     <string name="color_grey">Grey</string>
     <string name="color_dark_grey">Dark grey</string>
+    <string name="cfg_show_photo">Background photo</string>
+    <string name="cfg_photo_dim">Photo dimming</string>
+    <string name="opt_dim_light">Light</string>
+    <string name="opt_dim_medium">Medium</string>
+    <string name="opt_dim_strong">Strong</string>
 </resources>
