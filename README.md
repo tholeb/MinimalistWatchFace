@@ -57,6 +57,7 @@ The Customise screen is in English or French, following the watch's language.
 2. Swipe between the pages:
    - **Colour**: **Accent colour** (seconds hand and centre dot: orange, red, yellow, green, blue, violet, pink, white) and **Hands colour** (grey, white, dark grey).
    - **Show / hide**: set **Weather**, **Battery ring**, **Date**, **Seconds hand** and **Background photo** to **Show** or **Hide**.
+     Hiding the seconds hand saves battery: the minute hand then jumps once a minute, so the face redraws once a minute instead of every second.
    - **Photo dimming**: **Light**, **Medium** or **Strong**. This darkens the background photo so the hands and widgets stay readable.
    - **Complications**: tap a widget to pick one from the watch or any installed app. The rings (**Left ring**, **Right ring**) only offer bezel-friendly widgets: gauges and progress bars fill the arc (green for a range, blue for a goal, the widget's own colours for segments); text widgets are written along the bezel with their icon. **Bottom widget** is under the clock and shows the chosen widget's icon and value, centred.
 

@@ -788,19 +788,27 @@
       <Transform target="angle" value="[HOUR_0_11_MINUTE] * 30" />
       <Variant mode="AMBIENT" target="alpha" value="130" />
     </PartDraw>
-    <!-- Minute -->
+    <!-- Minute + second. With seconds hidden, the minute hand uses [MINUTE] only, so nothing on the
+         face changes more than once a minute and the renderer can stop redrawing every second. -->
+    <ListConfiguration id="show_seconds">
+    <ListOption id="on">
     <PartDraw x="0" y="0" width="450" height="450" pivotX="0.5" pivotY="0.5">
       <Line startX="225" startY="225" endX="225" endY="62"><Stroke color="[CONFIGURATION.hands]" thickness="6" cap="ROUND" /></Line>
       <Transform target="angle" value="[MINUTE_SECOND] * 6" />
       <Variant mode="AMBIENT" target="alpha" value="130" />
     </PartDraw>
     <!-- Second (hidden in always-on mode) -->
-    <ListConfiguration id="show_seconds">
-    <ListOption id="on">
     <PartDraw x="0" y="0" width="450" height="450" pivotX="0.5" pivotY="0.5">
       <Line startX="225" startY="252" endX="225" endY="40"><Stroke color="[CONFIGURATION.accent]" thickness="2" cap="ROUND" /></Line>
       <Transform target="angle" value="[SECOND] * 6" />
       <Variant mode="AMBIENT" target="alpha" value="0" />
+    </PartDraw>
+    </ListOption>
+    <ListOption id="off">
+    <PartDraw x="0" y="0" width="450" height="450" pivotX="0.5" pivotY="0.5">
+      <Line startX="225" startY="225" endX="225" endY="62"><Stroke color="[CONFIGURATION.hands]" thickness="6" cap="ROUND" /></Line>
+      <Transform target="angle" value="[MINUTE] * 6" />
+      <Variant mode="AMBIENT" target="alpha" value="130" />
     </PartDraw>
     </ListOption>
     </ListConfiguration>
