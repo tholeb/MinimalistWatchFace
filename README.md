@@ -18,7 +18,7 @@ Every widget can be swapped, recoloured or hidden from the watch itself. Here ar
 | Fitness | Minimal | Always-on |
 |:---:|:---:|:---:|
 | <img src="docs/screenshots/fitness.png" width="220"> | <img src="docs/screenshots/minimal.png" width="220"> | <img src="docs/screenshots/always-on.png" width="220"> |
-| Sleep stages as coloured segments, heart rate gauge, steps below; green accent | Battery ring, date and weather hidden; text widgets only; violet accent | Only the clocks and the battery ring, dimmed |
+| Sleep stages as coloured segments, heart rate gauge, steps below; green accent | Battery ring, date and weather hidden; text widgets only; violet accent | Only the digital clock and the battery ring, dimmed |
 
 | Photo, light dimming | Photo, medium dimming | Photo, strong dimming |
 |:---:|:---:|:---:|
@@ -47,7 +47,7 @@ How the rings show each kind of widget:
 - **Segments** (sleep stages…): the arc uses the widget's own colours.
 - **Text** (barometer, world clock, alarm…): no arc; the icon and value are centred along the bezel, with the title on a smaller curve inside.
 
-**Always-on display**: only the digital clock, the hour and minute hands and the battery ring stay, dimmed to about half brightness. Widgets, weather, date, the background photo and the seconds hand are hidden.
+**Always-on display**: only the digital clock and the battery ring stay, dimmed to about half brightness. All three hands, widgets, weather, date and the background photo are hidden to save battery.
 
 ## Customise it on the watch
 
